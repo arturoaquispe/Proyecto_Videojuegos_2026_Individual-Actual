@@ -1,4 +1,4 @@
-﻿# ==========================================
+# ==========================================
 # RESACA Y HORIZONTE - SCRIPT EJECUTABLE (ASSETS COMENTADOS)
 # ==========================================
 
@@ -28,7 +28,6 @@ label start:
 label act1:
     scene escena1 with fade
     # play music "lofi_rain.mp3" fadein 1.0
-    # show leo desk with dissolve
 
     n "La laptop abierta. El documento casi en blanco. El correo del profesor dice: 'Avance obligatorio para el viernes'."
     n "Lo relees. No respondes. Cierras la pestaña."
@@ -51,7 +50,7 @@ label act1:
             $ project_status = "ignored"
             l "Mañana. O pasado. Ya veremos."
             n "La oscuridad gana por hoy."
-
+    scene imagesplaya
     # play sound phone_vibrate.mp3
     n "El teléfono vibra. Bernard."
     b "*Mensaje* Cancha pública. 7PM. Trae hielos. Necesito despejarme de la tesis."
@@ -85,7 +84,7 @@ label act1:
 # ACTO 2: LA RESACA (CONFRONTACIÓN) - INTERCONECTADO
 # ==========================================
 label act2:
-    # scene bg_room_morning with fade
+    scene habitacion_desorden
     # play music "morning_static.mp3" fadein 1.0
     # show leo bed with dissolve
 
@@ -144,7 +143,7 @@ label act2_court:
         $ bernard_tie = "strained"
 
     n "Bernard te pasa una botella de agua. La abres o la dejas."
-
+    scene cancaha_de_baloncesto11 with fade
     menu:
         "Tomar agua. Quedarte cerca de la cancha. Respirar.":
             $ drinking = "controlled"
@@ -194,11 +193,14 @@ label act2_court:
 # ESCENA: NOCHE / PUNTO DE QUIEBRE
 # ==========================================
 label act2_evening:
-    # scene bg_streets_night with fade
+    scene habitacion_manana
     # play music "city_hum.mp3" fadein 1.0
     # show leo standing at center with dissolve
 
     n "Anochece. La cabeza gira. El cuerpo pide pausa o más ruido."
+    show celular:
+        xpos 1385
+        ypos 530
     n "Bernard te manda un mensaje: '¿Todo bien? No me dejaste claro si vienes a la cancha mañana'."
 
     if drinking == "heavy" and impulse >= 2:
@@ -232,7 +234,7 @@ label act2_evening:
 # ACTO 3: CONVERGENCIA SEGÚN TRAYECTORIA
 # ==========================================
 label path_resolution:
-    # scene bg_library_corner with fade
+    scene biblioteca
     # play music "quiet_pages.mp3" fadein 1.0
     n "No es epifanía. Es oficio."
     l "Termino porque ya no quiero cargar con lo pendiente. No por pasión, por honestidad."
@@ -240,7 +242,7 @@ label path_resolution:
     jump ending_bridge
 
 label path_bridge:
-    # scene bg_library_window with fade
+    scene biblioteca ventana
     # play music "hopeful_strings.mp3" fadein 1.0
     n "El título no es el destino. Es el puente."
     l "Termino para poder elegir. No para tener todas las respuestas."
@@ -249,7 +251,7 @@ label path_bridge:
     jump ending_bridge
 
 label path_choice:
-    # scene bg_open_road with fade
+    scene ventana_abierta
     # play music "clear_piano.mp3" fadein 1.0
     n "Por primera vez, el silencio no asusta. Ordena."
     l "Acabo porque finalmente elijo. No por el papel. Por la capacidad de decidir."
@@ -258,7 +260,7 @@ label path_choice:
     jump ending_choice
 
 label path_spiral:
-    # scene bg_dorm_night with fade
+    scene final bad
     # play music "static_hum.mp3" fadein 1.0
     n "Las latas se acumulan. El documento sigue abierto, pero ya no lo miras."
     n "Bernard te escribe. No respondes. El teléfono se apaga."
@@ -267,15 +269,15 @@ label path_spiral:
     jump ending_spiral
 
 label path_accident:
-    # scene bg_street_night with fade
-    # play music "car_pass.mp3" fadein 1.0
+    scene accidente
+    play music "Lil Peep - Life Is Beautiful.ogg" fadein 1.0
     n "Sales tarde. La cabeza nublada. Cruzas sin mirar."
     n "El freno rechina. El impacto es seco."
     n "No hay música de fondo. Solo el sonido de las llantas y el silencio que sigue."
     jump ending_accident
 
 label path_overdose:
-    # scene bg_room_night with fade
+    scene finalalcochol
     # play music "slow_heartbeat.mp3" fadein 1.0
     n "Una cerveza. Otra. Un trago fuerte. El cuerpo deja de responder."
     n "No es un drama de película. Es un descuido acumulativo."
@@ -357,3 +359,4 @@ label ending_choice:
             $ project_status = "touched"
             jump start
     return
+return
