@@ -16,8 +16,8 @@ default project_status = "touched" # "touched", "delayed", "ignored"
 # INICIO
 # ==========================================
 label start:
-    # scene black with fade
-    # play music "rain_window.mp3" fadein 1.0
+    scene black with fade
+    play music "guillermoanaya-city-ambience.mp3" fadein 1.0
     n "No es que no quiera hacerlo. Es que no sé ni por dónde empezar."
     n "El proyecto del electivo lleva dos semanas sin tocarlo. El correo sigue ahí."
     jump act1
@@ -27,7 +27,7 @@ label start:
 # ==========================================
 label act1:
     scene escena1 with fade
-    # play music "lofi_rain.mp3" fadein 1.0
+    play music "olas_costa_verde.ogg" fadein 1.0
 
     n "La laptop abierta. El documento casi en blanco. El correo del profesor dice: 'Avance obligatorio para el viernes'."
     n "Lo relees. No respondes. Cierras la pestaña."
@@ -85,7 +85,7 @@ label act1:
 # ==========================================
 label act2:
     scene habitacion_desorden
-    # play music "morning_static.mp3" fadein 1.0
+    play music "d4vd-Romantic-Homicide.ogg" fadein 1.0
     # show leo bed with dissolve
 
     n "Amanece. La boca seca. La luz entra sin permiso."
@@ -120,7 +120,7 @@ label act2:
 # ==========================================
 label act2_court:
     scene cancaha_de_baloncesto1 with fade
-    # play music "ball_bounce_cheap.mp3" fadein 1.0
+    play music "Gigi Perez - Sailor Song.mp3" fadein 1.0
     # show bernard stretching at center with dissolve
     # show leo walking at left with dissolve
 
@@ -194,7 +194,7 @@ label act2_court:
 # ==========================================
 label act2_evening:
     scene habitacion_manana
-    # play music "city_hum.mp3" fadein 1.0
+    play music "Between the Bars - Elliott Smith.mp3" fadein 1.0
     # show leo standing at center with dissolve
 
     n "Anochece. La cabeza gira. El cuerpo pide pausa o más ruido."
@@ -235,7 +235,7 @@ label act2_evening:
 # ==========================================
 label path_resolution:
     scene biblioteca
-    # play music "quiet_pages.mp3" fadein 1.0
+    play music "has-to-be-you.ogg" fadein 1.0
     n "No es epifanía. Es oficio."
     l "Termino porque ya no quiero cargar con lo pendiente. No por pasión, por honestidad."
     n "El documento se guarda. La pantalla se apaga. El peso se vuelve movimiento."
@@ -243,7 +243,7 @@ label path_resolution:
 
 label path_bridge:
     scene biblioteca ventana
-    # play music "hopeful_strings.mp3" fadein 1.0
+    play music "Crimson Ways.ogg" fadein 1.0
     n "El título no es el destino. Es el puente."
     l "Termino para poder elegir. No para tener todas las respuestas."
     b "*Audio* Mañana cancha. Trae tu mejor cara de superviviente."
@@ -252,7 +252,7 @@ label path_bridge:
 
 label path_choice:
     scene ventana_abierta
-    # play music "clear_piano.mp3" fadein 1.0
+    play music "I-Know-You.ogg" fadein 1.0
     n "Por primera vez, el silencio no asusta. Ordena."
     l "Acabo porque finalmente elijo. No por el papel. Por la capacidad de decidir."
     n "No sabes qué viene después. Y eso, por fin, no es miedo."
@@ -261,7 +261,7 @@ label path_choice:
 
 label path_spiral:
     scene final bad
-    # play music "static_hum.mp3" fadein 1.0
+    play music "August 10 - Julie Doiron - Topic (128k).mp3" fadein 1.0
     n "Las latas se acumulan. El documento sigue abierto, pero ya no lo miras."
     n "Bernard te escribe. No respondes. El teléfono se apaga."
     l "Mañana será otro día. O no."
@@ -278,7 +278,7 @@ label path_accident:
 
 label path_overdose:
     scene finalalcochol
-    # play music "slow_heartbeat.mp3" fadein 1.0
+    play music "The Sun's Gone Dim and the Sky's Turned Black - Jóhann Jóhannsson.mp3" fadein 1.0
     n "Una cerveza. Otra. Un trago fuerte. El cuerpo deja de responder."
     n "No es un drama de película. Es un descuido acumulativo."
     n "El teléfono vibra. Nadie contesta."
